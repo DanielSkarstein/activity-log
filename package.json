@@ -22,6 +22,6 @@
 		"@vercel/ncc": "^0.44.1",
 		"eslint": "^10.14.0",
 		"eslint-plugin-security": "^4.2.1",
-		"globals": "^17.14.0"
+		"globals": "^17.15.0"
 	}
 }
